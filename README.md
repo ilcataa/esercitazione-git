@@ -1,1 +1,5 @@
-# Esercitazione Git - verisone master
+<<<<<<< HEAD
+# Esercitazione Git
+=======
+# Esercitazione Git 
+>>>>>>> sviluppo
